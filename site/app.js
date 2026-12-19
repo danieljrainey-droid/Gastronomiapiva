@@ -914,10 +914,10 @@ function isSameCalendarDay(a, b) {
 }
 const ORARIO_STRAORDINARIO = [{
   date: [2026, 12, 20],
-  times: ['8:00 – 13:00', '16:30 – 20:00']
+  times: ['8:00 – 13:00', '16:30 – 19:30']
 }, {
   date: [2026, 12, 27],
-  times: ['8:00 – 13:00', '16:30 – 20:00']
+  times: ['8:00 – 13:00', '16:30 – 19:30']
 }];
 function getSpecialHoursForDate(date) {
   const d0 = new Date(date.getFullYear(), date.getMonth(), date.getDate());
