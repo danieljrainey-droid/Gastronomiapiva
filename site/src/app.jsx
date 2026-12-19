@@ -487,9 +487,8 @@ function isSameCalendarDay(a, b) {
    home, non cambia la tabella settimanale standard in Contatti. Cancellare la
    voce quando è passata. Formato: { date: [anno, mese(1-12), giorno], times: [...] }. */
 const ORARIO_STRAORDINARIO = [
-  { date: [2026, 12, 13], times: ['8:00 – 13:00'] },
-  { date: [2026, 12, 20], times: ['8:00 – 13:00', '17:00 – 20:00'] },
-  { date: [2026, 12, 27], times: ['8:00 – 13:00', '17:00 – 20:00'] },
+  { date: [2026, 12, 20], times: ['8:00 – 13:00', '16:30 – 20:00'] },
+  { date: [2026, 12, 27], times: ['8:00 – 13:00', '16:30 – 20:00'] },
 ];
 function getSpecialHoursForDate(date) {
   const d0 = new Date(date.getFullYear(), date.getMonth(), date.getDate());
