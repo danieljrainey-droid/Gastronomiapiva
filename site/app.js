@@ -1294,9 +1294,6 @@ const MENU_DISHES = [{
   name: 'Scaloppine di Pollo al Marsala',
   src: 'images/dishes/scaloppine_pollo_marsala.jpg'
 }, {
-  name: 'Cioccolato Laica',
-  src: 'images/dishes/laica_cioccolato.jpg'
-}, {
   name: 'Pane di Semola Forte',
   src: 'images/dishes/pane_di_semola_forte.jpg'
 }, {
@@ -1353,9 +1350,6 @@ const MENU_DISHES = [{
   name: "Tonno di Carloforte",
   src: "images/dishes/tonno_di_carloforte.jpg"
 }, {
-  name: "Babbi Dolcetorta al pistacchio",
-  src: "images/dishes/babbi_dolcetorta_al_pistacchio.jpg"
-}, {
   name: "Babbi Viennesi Classico",
   src: "images/dishes/babbi_viennesi_classico.jpg"
 }, {
@@ -1364,9 +1358,6 @@ const MENU_DISHES = [{
 }, {
   name: "Taglio di Salmone",
   src: "images/dishes/taglio_di_salmone.jpg"
-}, {
-  name: 'Cioccolato Origine',
-  src: "images/dishes/cioccolato_origine.jpg"
 }, {
   name: 'Prosciutto di Parma 24 Mesi',
   src: 'images/dishes/prosciutto_di_parma_24_mesi.jpg'
@@ -1412,9 +1403,6 @@ const MENU_DISHES = [{
 }, {
   name: 'Distillati Of Bonollo 1908',
   src: "images/dishes/grappe_of_bonollo.jpg"
-}, {
-  name: 'Coccole Of Bonollo',
-  src: "images/dishes/coccole_of_bonollo.jpg"
 }, {
   name: 'Chocotaste Of Bonollo',
   src: "images/dishes/chocotaste_of_bonollo.jpg"
@@ -1542,12 +1530,6 @@ const MENU_DISHES = [{
   name: "Foglie d'Ulivo agli Spinaci",
   src: 'images/dishes/foglie_ulivo_spinaci.jpg'
 }, {
-  name: 'Torronfetta Barbero',
-  src: 'images/dishes/torronfetta_barbero.jpg'
-}, {
-  name: 'Marmellata di Limoni di Sicilia',
-  src: 'images/dishes/marmellata_limoni_sicilia.jpg'
-}, {
   name: 'Confettura di Mirtilli Brezzo',
   src: 'images/dishes/confettura_mirtilli_brezzo.jpg'
 }, {
@@ -1556,9 +1538,6 @@ const MENU_DISHES = [{
 }, {
   name: "Miele all'Arancio Brezzo",
   src: 'images/dishes/miele_arancio_brezzo.jpg'
-}, {
-  name: 'Atlante dei Mieli Brezzo',
-  src: 'images/dishes/atlante_dei_mieli_brezzo.png'
 }, {
   name: 'Miele del Favo Acacia Brezzo',
   src: 'images/dishes/miele_favo_acacia_brezzo.png'
@@ -1575,29 +1554,11 @@ const MENU_DISHES = [{
   name: 'Assortimento Tisane Biologiche Brezzo',
   src: 'images/dishes/tisane_biologiche_brezzo.png'
 }, {
-  name: 'Amaretti Morbidi Brezzo',
-  src: 'images/dishes/amaretti_morbidi_brezzo.jpg'
-}, {
-  name: 'Le Creme Spalmabili Brezzo',
-  src: 'images/dishes/creme_spalmabili_brezzo.jpg'
-}, {
-  name: 'Composta di Frutta Bio Brezzo',
-  src: 'images/dishes/composta_frutta_bio_brezzo.jpg'
-}, {
-  name: 'Tris di Sughi Brezzo',
-  src: 'images/dishes/tris_sughi_brezzo.jpg'
-}, {
   name: 'Tris di Specialità al Tartufo Brezzo',
   src: 'images/dishes/tris_tartufo_brezzo.jpg'
 }, {
-  name: 'Salsa Dolce Brezzo',
-  src: 'images/dishes/salsa_dolce_brezzo.jpg'
-}, {
   name: 'Confetture Albicocca e Pesca Lazzaris',
   src: 'images/dishes/confetture_albicocca_pesca_lazzaris.jpg'
-}, {
-  name: 'Gianduiotto Fondente Barbero',
-  src: 'images/dishes/gianduiotto_fondente_barbero.jpg'
 }, {
   name: 'Olio Extra Vergine di Oliva Biologico Salvagno',
   src: 'images/dishes/olio_evo_biologico_salvagno.jpg'
@@ -1714,10 +1675,6 @@ const MENU_DISHES = [{
 }, {
   name: 'Crema Dolce al Pistacchio',
   src: 'images/dishes/crema_dolce_al_pistacchio.jpg',
-  season: 'feste'
-}, {
-  name: 'Torrone Assortimento',
-  src: 'images/dishes/torrone_assortimento.jpg',
   season: 'feste'
 }, {
   name: 'Fiasconaro',
@@ -1926,7 +1883,6 @@ const DISH_DESCRIPTIONS = {
   'Cappelletti Mostarda': 'Cappelletti dolci fritti ripieni di mostarda, spolverati di zucchero a velo. Dolce della tradizione carnevalesca veneta.',
   'Porchetta di Nostra Produzione': 'Porchetta arrosto di nostra produzione, profumata con rosmarino, aglio e finocchietto, cotta lentamente fino a renderla morbida e saporita.',
   'Scaloppine di Pollo al Marsala': 'Fettine di petto di pollo cotte in padella e sfumate con Marsala, per una salsa delicata e vellutata.',
-  'Cioccolato Laica': 'Cioccolato Laica, amore per il cioccolato dal 1946. Tradizione, qualità e talento da Arona.',
   'Pane di Semola Forte': 'Pane di semola rimacinata di grano duro con lievito madre, marchio Forte di Altamura. Crosta croccante e mollica soffice e profumata.',
   'Taralli Danieli': 'Taralli pugliesi fatti a mano da Danieli, il forno delle Puglie di Bitonto. Nelle varianti Cacio e Pepe, Pizza e Delizie dolci.',
   'Lasagne Carne': 'Pasta fresca, ragù, besciamella, grana',
@@ -1935,11 +1891,9 @@ const DISH_DESCRIPTIONS = {
   'Involtini Valdostani': 'Melanzane, prosciutto cotto, formaggio.',
   "Sciroppo per l'inverno": 'Miele italiano, propoli, olio di eucalipto e pino mugo — il rimedio naturale degli Alpi.',
   'Tonno di Carloforte': "Tonno di corsa sott'olio d'oliva, pescato e inscatolato a Carloforte. Tonnare P.I.A.M.",
-  'Babbi Dolcetorta al pistacchio': 'Wafer al pistacchio rivestito di cioccolato al latte — specialità della tradizione romagnola.',
   'Babbi Viennesi Classico': 'Wafer ripieno di crema alle nocciole, rivestito di cioccolato fondente — un classico Babbi dal 1952.',
   'Pan Brioche Antonio Mattei': 'Fette di pan brioche tostate Antonio Mattei, fabbrica pratese dal 1858 — disponibili classiche, integrali o senza zucchero.',
   'Taglio di Salmone': 'Filetto di salmone fresco, tagliato al momento al banco — ideale da cuocere in padella, al forno o da gustare marinato.',
-  'Cioccolato Origine': 'Tavolette di cioccolato senza zuccheri aggiunti — al latte, fondente, con nocciole o pistacchi.',
   'Prosciutto di Parma 24 Mesi': 'Prosciutto di Parma DOP stagionato 24 mesi — Battilani di Riazzi. Dolce, profumato, tagliato al coltello.',
   'Prosciutto di San Daniele Magnum': 'Prosciutto di San Daniele DOP Linea Extra Magnum — Carni Padane. Stagionatura lunga, dolce e delicato, tagliato al coltello.',
   'Frutta in Acquavite Prunotto': 'Frutta sotto spirito Mariangela Prunotto, in due gusti: ciliegie in acquavite e vinaccia di Moscato, e uva in acquavite di vinaccia di Moscato. Da gustare a fine pasto o con formaggi e dolci.',
@@ -1955,7 +1909,6 @@ const DISH_DESCRIPTIONS = {
   'Albicocche in Grappa Brezzo': "Frutta intera conservata in sciroppo con grappa — la linea 'Le Grappolose' di Brezzo.",
   'Ciliegia in Liquore Brezzo': "Ciliegie intere conservate in liquore — la linea 'Le Grappolose' di Brezzo.",
   'Distillati Of Bonollo 1908': "La linea Of di Bonollo 1908: Of Dorange all'arancia, Grappa Of Amarone Barrique e Amaro Of. Da fine pasto, in bottiglie da collezione. Disponibili anche in confezione regalo.",
-  'Coccole Of Bonollo': "Cioccolatini Coccole Of di Bonollo, ripieni di Grappa Of Amarone Barrique.",
   'Chocotaste Of Bonollo': "Cofanetto Chocotaste di Bonollo: bottiglia di Grappa Of Amarone Barrique e sigaro di cioccolato fondente, in elegante scatola da collezione.",
   'Bonollo Cuore 1908': "Grappa Bonollo 1908 in boccia di vetro con cuore decorativo, in elegante confezione regalo.",
   'Cremini Baratti & Milano': "Confezione regalo di cremini assortiti Baratti & Milano, storica cioccolateria torinese dal 1858.",
@@ -2032,30 +1985,20 @@ const DISH_DESCRIPTIONS = {
   'Torta Formaggi': 'Torta di formaggi a strati, guarnita con noci e ciliegine candite — ideale per antipasto o buffet.',
   'Ricottine di Bufala': 'Ricotta di latte di bufala, fresca e cremosa — in monoporzione.',
   "Foglie d'Ulivo agli Spinaci": 'Pasta di semola di grano duro agli spinaci a forma di foglia d\'ulivo, delle Specialità Salvagno. Ideale con condimenti leggeri a base di olio extravergine.',
-  'Torronfetta Barbero': 'Torrone friabile D. Barbero in fette sottili, disponibile con mandorle o pistacchi. Croccante e delicato, perfetto con il caffè.',
-  'Marmellata di Limoni di Sicilia': 'Marmellata di limoni di Sicilia Fiasconaro, dal profumo intenso e agrumato. Ottima sulle fette biscottate o per farcire dolci.',
   'Confettura di Mirtilli Brezzo': 'Confettura di mirtilli Brezzo "La Sciroppata", lavorata a mano con frutta fresca. Ideale su crostate, formaggi e colazioni genuine.',
   'Confettura Chiaverini': "Confetture extra Chiaverini di Firenze dal 1928, nei gusti More di Rovo Selvatiche, Fichi con Mandorle, Marroni e Mele Renette.",
   "Miele all'Arancio Brezzo": 'Miele italiano Brezzo aromatizzato all\'arancio, nel vasetto con cucchiaino in legno. Delicato e profumato, perfetto per tè e tisane.',
-  'Atlante dei Mieli Brezzo': 'Cofanetto degustazione Brezzo con 18 mieli monoflorali italiani in vasetti da assaggio — un viaggio alla scoperta dei principali mieli italiani. Venduti in un\'unica confezione, come mostrato in foto.',
   'Miele del Favo Acacia Brezzo': 'Miele di acacia Brezzo ancora nel favo, nella cera d\'origine. Da gustare a fette o spalmato sul pane.',
   'Miele di Acacia Biologico Brezzo': 'Miele italiano di acacia biologico Brezzo, chiaro e delicato, non cristallizza. Da agricoltura biologica certificata.',
   'Crema Fondente Brezzo': 'Crema spalmabile al cioccolato fondente Brezzo, ottenuta esclusivamente da Nocciola Piemonte I.G.P. Ottima sul pane o a cucchiaiate.',
   'Miele di Castagno, Acacia e Corbezzolo Brezzo': 'Mieli italiani Brezzo: Castagno, dal gusto intenso e leggermente amarognolo; Acacia, chiaro e delicato, non cristallizza; Corbezzolo, intenso e amarognolo, tipico della macchia mediterranea. Ideali con formaggi stagionati. Disponibili singolarmente, non in un\'unica confezione.',
   'Assortimento Tisane Biologiche Brezzo': 'Espositore con assortimento completo di tisane da agricoltura biologica Brezzo: Camomilla, Liquirizia-Finocchio, Drenante, Tè Verde, Mirtillo, Digestiva, Seraserena, Bioregola, Depurativa, Tiglio-Arancio, Malva, Limone-Zenzero, Menta-Verbena, Rooibos-Mandarino-Zenzero, Melograno, Arancia-Cannella-Zenzero, Finocchio, Pino Mugo-Eucalipto, Rosa Canina-Ibisco, Zenzero-Curcuma. Ogni gusto è disponibile singolarmente, non in un\'unica confezione.',
-  'Amaretti Morbidi Brezzo': 'Amaretti morbidi Brezzo nei gusti Misto Frutta, Limone e Pesca e Cioccolato, senza glutine. Disponibili singolarmente, non in un\'unica confezione.',
-  'Le Creme Spalmabili Brezzo': 'Confezione regalo Brezzo con creme spalmabili: Crema di Mandorla, Crema di Pistacchio, Crema Gianduia, Crema Fondente e Noccolata Nocciolata al miele e nocciola. Venduti in un\'unica confezione, come mostrato in foto.',
-  'Composta di Frutta Bio Brezzo': 'Confezione regalo Brezzo con composte di frutta biologica, con solo zuccheri della frutta: Albicocche, Ciliegie, Mirtilli, Fragole, More e Arance Amare. Venduti in un\'unica confezione, come mostrato in foto.',
-  'Tris di Sughi Brezzo': 'Confezione regalo Brezzo con tre sughi pronti: Cacio e Pepe, Sugo alla Carbonara, Sugo all\'Amatriciana. Venduti in un\'unica confezione, come mostrato in foto.',
   'Tris di Specialità al Tartufo Brezzo': 'Confezione regalo Brezzo con tre specialità al tartufo: Sale con Tartufo, Salsa Tartufata, Crema di Tartufo Bianco. Venduti in un\'unica confezione, come mostrato in foto.',
-  'Salsa Dolce Brezzo': 'Salse dolci Brezzo nei gusti Pere e Zenzero e Peperone Senapato, ideali per accompagnare formaggi e carni bollite. Vendute in un\'unica confezione, come mostrato in foto.',
   'Confetture Albicocca e Pesca Lazzaris': 'Confetture Lazzaris di albicocca e pesca, con solo zucchero d\'uva. Frutta selezionata dal gusto naturale e genuino. Disponibili singolarmente, non in un\'unica confezione.',
-  'Gianduiotto Fondente Barbero': 'Gianduiotti fondenti D. Barbero di Asti, nella latta vintage da collezione. Cioccolato pregiato con nocciole del Piemonte.',
   'Olio Extra Vergine di Oliva Biologico Salvagno': 'Olio extravergine di oliva biologico Frantoio Salvagno, spremuto a freddo. Fruttato ed equilibrato, ideale a crudo.',
   'Olio Anfosso': "Olio extravergine di oliva Anfosso, nelle iconiche bottiglie dipinte a mano con animali. Disponibile in diversi soggetti.",
   'Crema di Pistacchio': 'Pesto di pistacchio Peccatucci di Mamma Andrea, da Palermo: gusto salato-dolce, perfetto su bruschette, pasta o formaggi.',
   'Crema Dolce al Pistacchio': 'Crema spalmabile dolce al pistacchio Peccatucci di Mamma Andrea, da Palermo: da gustare su pane, dolci o a cucchiaiate.',
-  'Torrone Assortimento': 'Assortimento di torroncini artigianali in sei gusti — mandorla, pistacchio, cioccolato fondente e frutta candita — per un regalo goloso delle feste.',
   'Fiasconaro': 'Panettoni e specialità gastronomiche della pasticceria siciliana Fiasconaro. Scopri tutta la collezione.',
   'Colomba Classica': 'Colomba artigianale Fiasconaro con canditi d\'arancia e glassa di mandorle. Disponibile in una varietà di gusti secondo la disponibilità in negozio: chiedi al banco le proposte del momento.'
 };
@@ -2097,7 +2040,6 @@ const DISH_DESCRIPTIONS_VEC = {
   'Cappelletti Mostarda': 'Capeléti dolsi friti co\' drento la mostarda, co\' su el zùcaro a vélo. Dolse de Carneval de \'na volta.',
   'Porchetta di Nostra Produzione': 'Porchéta rostìa fata da nualtri, profumàda co\' rosmarin, ajo e finociéto, còta pian fin che la vien morbida e saorìa.',
   'Scaloppine di Pollo al Marsala': 'Fetine de peto de polastro còte in tècia e sfumàe co\' Marsala, par \'na salsa delicàda e velutàda.',
-  'Cioccolato Laica': 'Ciocolàto Laica, amor par el ciocolàto dal 1946. Tradizion e qualità da Arona.',
   'Pane di Semola Forte': 'Pan de semola de gran duro co\' lievito madre, marca Forte de Altamura. Crosta crocante e mòlica morbida e profumàda.',
   'Taralli Danieli': 'Taralli pugliesi fati a man da Danieli, el forno de le Puglie de Bitonto. Cacio e Pévare, Pissa e Delisie dolsi.',
   'Lasagne Carne': 'Pasta fresca, ragù, besciamela, Grana',
@@ -2106,11 +2048,9 @@ const DISH_DESCRIPTIONS_VEC = {
   'Involtini Valdostani': 'Melansane, prosciuto còto, formajo.',
   "Sciroppo per l'inverno": 'Miel italian, própoli, ojo de eucalipto e pin mugo — el rimedio natural de le montagne.',
   'Tonno di Carloforte': 'Ton de corsa soto ojo d\'oliva, ciapà e inscatolà a Carloforte. Tonnare P.I.A.M.',
-  'Babbi Dolcetorta al pistacchio': 'Wafer al pistacio investìo de ciocolàto al late — specialità de la Romagna.',
   'Babbi Viennesi Classico': 'Wafer pien de crema a le noséle, investìo de ciocolàto fondente — un clàssico Babbi dal 1952.',
   'Pan Brioche Antonio Mattei': 'Fete de pan brioche rostìe Antonio Mattei, fàbrica de Prato dal 1858 — ghe n\'è clàssiche, integrài o sensa zùcaro.',
   'Taglio di Salmone': 'Fileto de salmon fresco, tajà sul momento al banco — bon da còsar in tècia, al forno o da gustar marinà.',
-  'Cioccolato Origine': 'Tavolete de ciocolàto sensa zùcaro zontà — al late, fondente, co\' nosele o pistaci.',
   'Prosciutto di Parma 24 Mesi': 'Prosciuto de Parma DOP stagionà 24 mesi — Battilani de Riazzi. Dolse, profumà, tajà col cortèl.',
   'Prosciutto di San Daniele Magnum': 'Prosciuto de San Daniele DOP Linea Extra Magnum — Carni Padane. Stagionà a longo, dolse e delicà, tajà col cortèl.',
   'Frutta in Acquavite Prunotto': 'Fruta soto spìrito Mariangela Prunotto, in do gusti: siriese in acquavita e vinacia de Moscato, e ua in acquavita de vinacia de Moscato. Da magnar a fin pasto o co\' formaji e dolsi.',
@@ -2126,7 +2066,6 @@ const DISH_DESCRIPTIONS_VEC = {
   'Albicocche in Grappa Brezzo': 'Fruta intiera tegnùa in tel siropo co\' la grapa — la linea "Le Grappolose" de Brezzo.',
   'Ciliegia in Liquore Brezzo': 'Siriese intiere tegnùe in liquore — la linea "Le Grappolose" de Brezzo.',
   'Distillati Of Bonollo 1908': 'La linea Of de Bonollo 1908: Of Dorange co\' l\'arancio, Grapa Of Amarone Barrique e Amaro Of. Da finir el disnar, in botilie da colessión. Disponìbili anca in pachéto regalo.',
-  'Coccole Of Bonollo': 'Ciocolatini Coccole Of de Bonollo, co\' drento la Grapa Of Amarone Barrique.',
   'Chocotaste Of Bonollo': 'Pachéto regalo Chocotaste de Bonollo: botilia de Grapa Of Amarone Barrique e sigaro de ciocolàto fondente, in scatola elegante da colessión.',
   'Bonollo Cuore 1908': 'Grapa Bonollo 1908 in botilia de véro co\' un cuor decorativo, in elegante pachéto regalo.',
   'Cremini Baratti & Milano': 'Pachéto regalo de cremini missi Baratti & Milano, ciocolateria storica de Torino dal 1858.',
@@ -2203,30 +2142,20 @@ const DISH_DESCRIPTIONS_VEC = {
   'Torta Formaggi': 'Torta de formaji a strati, guarnìa co\' nose e siriesete candìe — giusta par scominsiar o buffet.',
   'Ricottine di Bufala': 'Ricota de late de bùfala, fresca e cremosa — in monoporsion.',
   "Foglie d'Ulivo agli Spinaci": 'Pasta de semola de gran duro co\' spinasse a forma de foja d\'ulivo, de le Specialità Salvagno. Giusta co\' condimenti lisieri de ojo bon.',
-  'Torronfetta Barbero': 'Torón friàbile D. Barbero in fete sotìe, co\' màndole o pistaci. Crocante e delicà, giusto col cafè.',
-  'Marmellata di Limoni di Sicilia': 'Marmelàda de limoni de Sicilia Fiasconaro, profumàda e agrumàda. Bòna su le fete biscotàe o par farsir i dolsi.',
   'Confettura di Mirtilli Brezzo': 'Confetura de mirtili Brezzo "La Sciroppata", lavoràda a man co\' fruta fresca. Giusta su crostate, formaji e colassión genuine.',
   'Confettura Chiaverini': 'Confeture extra Chiaverini de Firense dal 1928, nei gusti More de Rovo Selvàdeghe, Fighi co\' Màndole, Maroni e Mele Renette.',
   "Miele all'Arancio Brezzo": 'Miel italian Brezzo profumà a la naranza, in tel vaséto col cuciarin de legno. Delicà, giusto par tè e tisane.',
-  'Atlante dei Mieli Brezzo': 'Scàtola de assaggio Brezzo co\' 18 mieli italiani in vasetini — un viajo par scoprir i mieli pi\' boni de l\'Italia. Vendùi insieme in t\'una confezion sola, come che se vede in foto.',
   'Miele del Favo Acacia Brezzo': 'Miel de acacia Brezzo ancora in tel favo, in te la cera. Bon a fete o spalmà sul pan.',
   'Miele di Acacia Biologico Brezzo': 'Miel italian de acacia biològico Brezzo, ciaro e delicà, no\' el cristalisa. Da agricoltura biològica.',
   'Crema Fondente Brezzo': 'Crema da spalmar al ciocolàto fondente Brezzo, fata sol co\' Nosèla Piemonte I.G.P. Bòna sul pan o a cuciaràe.',
   'Miele di Castagno, Acacia e Corbezzolo Brezzo': 'Mieli italiani Brezzo: Castagno, co\' un gusto forte e un poco mari; Acacia, ciaro e delicà, no\' el cristalisa; Corbezzolo, forte e mari, tìpico de la maquia mediteranea. Boni co\' i formaji stagionài. Se compra sépari, no tuti insieme in t\'una confezion.',
   'Assortimento Tisane Biologiche Brezzo': 'Espositor co\' tuta la sielta de tisane da agricoltura biològica Brezzo — camomìla, regolìsia-fenocio, tè verde, mortìdola e tante altre, par tuti i gusti. Ogni gusto se compra sépara, no in t\'una confezion sola.',
-  'Amaretti Morbidi Brezzo': 'Amareti morbidi Brezzo — Misto Fruta, Limon e Persego e Ciocolàto — sensa glutine. Se compra sépari, no tuti insieme in t\'una confezion.',
-  'Le Creme Spalmabili Brezzo': 'Pachéto regalo Brezzo co\' creme da spalmar: Crema de Màndola, Crema de Pistacio, Crema Gianduia, Crema Fondente e Nocciolata al miel e nosèla. Vendù insieme in t\'una confezion sola, come che se vede in foto.',
-  'Composta di Frutta Bio Brezzo': 'Pachéto regalo Brezzo co\' composte de fruta biològica, sol co\' i zùcari de la fruta: Armelini, Siriese, Mortìdole, Fragole, More e Naranse Amare. Vendù insieme in t\'una confezion sola, come che se vede in foto.',
-  'Tris di Sughi Brezzo': 'Pachéto regalo Brezzo co\' tre sughi pronti: Cacio e Pévare, Sugo a la Carbonara, Sugo a l\'Amatriciana. Vendù insieme in t\'una confezion sola, come che se vede in foto.',
   'Tris di Specialità al Tartufo Brezzo': 'Pachéto regalo Brezzo co\' tre specialità al tartufo: Sal co\' Tartufo, Salsa Tartufàda, Crema de Tartufo Bianco. Vendù insieme in t\'una confezion sola, come che se vede in foto.',
-  'Salsa Dolce Brezzo': 'Salse dolse Brezzo — Pere e Zenzero e Peperone Senapato — giuste co\' i formaji e la carne bolìa. Vendùe insieme in t\'una confezion sola, come che se vede in foto.',
   'Confetture Albicocca e Pesca Lazzaris': 'Confeture Lazzaris de armelin e persego, co\' sol zùcaro d\'ua. Fruta sielta dal gusto natural e genuin. Se compra sépari, no tute insieme in t\'una confezion.',
-  'Gianduiotto Fondente Barbero': 'Gianduioti fondenti D. Barbero de Asti, in te la lata vintage da colessión. Ciocolàto fin co\' nosele del Piemonte.',
   'Olio Extra Vergine di Oliva Biologico Salvagno': 'Ojo estravèrgine biologico Frantoio Salvagno, sprémù a fredo. Fruità e equilibrà, giusto a crudo.',
   'Olio Anfosso': 'Ojo estravèrgine de oliva Anfosso, in te le butilie iconiche depenta a man co\' animai. Disponìbile in pì sogeti.',
   'Crema di Pistacchio': 'Pesto de pistacio Peccatucci de Mamma Andrea, da Palermo: gusto salà-dolse, giusto su bruschéte, pasta o formaji.',
   'Crema Dolce al Pistacchio': 'Crema dolse da spalmar al pistacio Peccatucci de Mamma Andrea, da Palermo: da magnar su pan, dolsi o a cuciaràe.',
-  'Torrone Assortimento': 'Assortimento de toroncini fati a man in sie gusti — màndola, pistacio, ciocolàto fondente e fruta candìa — par un regalo goloso de le feste.',
   'Fiasconaro': 'Panetóni e specialità de la pasticeria siciliana Fiasconaro. Varda tuta la colession.',
   'Colomba Classica': 'Colomba fata a man Fiasconaro co\' candìi de naranza e glassa de màndole. Ghe n\'è de vari gusti secondo cosa che ghe xe in botéga: domanda al banco cosa che gh\'è incuò.'
 };
@@ -2245,7 +2174,6 @@ const DISH_NAME_VEC = {
   'Torta Formaggi': 'Torta de Formaji',
   'Ricottine di Bufala': 'Ricotine de Bùfala',
   'Selezione Champagne e Spumanti': 'Sielta de Champagne e Spumanti',
-  'Torrone Assortimento': 'Assortimento de Torón',
   'Colomba Classica': 'Colomba Clàssica',
   'Zucca al Forno': 'Suca al Forno',
   'Verza con Pancetta': "Verza co' la Pancéta",
@@ -2342,7 +2270,6 @@ const DISH_NAME_EN = {
   'Cappelletti Mostarda': 'Sweet Cappelletti with Mostarda',
   'Porchetta di Nostra Produzione': 'House-Made Porchetta',
   'Scaloppine di Pollo al Marsala': 'Chicken Scaloppine in Marsala',
-  'Cioccolato Laica': 'Laica Chocolate',
   'Pane di Semola Forte': 'Semolina Bread',
   'Taralli Danieli': 'Danieli Taralli',
   'Lasagne Carne': 'Meat Lasagna',
@@ -2360,11 +2287,9 @@ const DISH_NAME_EN = {
   'Baccalà alla Vicentina': 'Baccalà alla Vicentina',
   "Sciroppo per l'inverno": 'Winter Syrup',
   'Tonno di Carloforte': 'Carloforte Tuna',
-  'Babbi Dolcetorta al pistacchio': 'Pistachio Wafer Cake',
   'Babbi Viennesi Classico': 'Classic Viennese Wafer',
   'Pan Brioche Antonio Mattei': 'Toasted Brioche Slices',
   'Taglio di Salmone': 'Salmon Fillet',
-  'Cioccolato Origine': 'Origin Chocolate',
   'Prosciutto di Parma 24 Mesi': '24-Month Parma Ham',
   'Prosciutto di San Daniele Magnum': 'San Daniele Magnum Ham',
   'Frutta in Acquavite Prunotto': 'Prunotto Fruit in Spirits',
@@ -2380,7 +2305,6 @@ const DISH_NAME_EN = {
   'Albicocche in Grappa Brezzo': 'Apricots in Grappa',
   'Ciliegia in Liquore Brezzo': 'Cherries in Liqueur',
   'Distillati Of Bonollo 1908': 'Bonollo Of Spirits',
-  'Coccole Of Bonollo': 'Bonollo Coccole Of Chocolates',
   'Cremini Baratti & Milano': 'Baratti & Milano Cremini',
   'Chocotaste Of Bonollo': 'Bonollo Chocotaste Gift Box',
   'Bonollo Cuore 1908': 'Bonollo Cuore 1908',
@@ -2457,30 +2381,20 @@ const DISH_NAME_EN = {
   'Babà al Rhum': 'Rum Babà',
   'Babà al Limoncello': 'Limoncello Babà',
   "Foglie d'Ulivo agli Spinaci": 'Spinach Olive-Leaf Pasta',
-  'Torronfetta Barbero': 'Barbero Nougat Slices',
-  'Marmellata di Limoni di Sicilia': 'Sicilian Lemon Marmalade',
   'Confettura di Mirtilli Brezzo': 'Brezzo Blueberry Jam',
   'Confettura Chiaverini': 'Chiaverini Jams',
   "Miele all'Arancio Brezzo": 'Brezzo Orange Honey',
   'Confetture Albicocca e Pesca Lazzaris': 'Lazzaris Apricot & Peach Jams',
-  'Atlante dei Mieli Brezzo': 'Brezzo Honey Atlas Tasting Box',
   'Miele del Favo Acacia Brezzo': 'Brezzo Acacia Honeycomb',
   'Miele di Acacia Biologico Brezzo': 'Brezzo Organic Acacia Honey',
   'Crema Fondente Brezzo': 'Brezzo Dark Chocolate Hazelnut Spread',
   'Miele di Castagno, Acacia e Corbezzolo Brezzo': 'Brezzo Chestnut, Acacia & Strawberry Tree Honey',
   'Assortimento Tisane Biologiche Brezzo': 'Brezzo Organic Herbal Tea Assortment',
-  'Amaretti Morbidi Brezzo': 'Brezzo Soft Amaretti (Mixed Fruit / Lemon / Peach & Chocolate)',
-  'Le Creme Spalmabili Brezzo': 'Brezzo Spreadable Creams Gift Set',
-  'Composta di Frutta Bio Brezzo': 'Brezzo Organic Fruit Compote Gift Set',
-  'Tris di Sughi Brezzo': 'Brezzo Ready Sauce Trio',
   'Tris di Specialità al Tartufo Brezzo': 'Brezzo Truffle Specialty Trio',
-  'Salsa Dolce Brezzo': 'Brezzo Sweet Sauces (Pear & Ginger / Pepper & Mustard)',
-  'Gianduiotto Fondente Barbero': 'Barbero Dark Gianduiotto',
   'Olio Extra Vergine di Oliva Biologico Salvagno': 'Salvagno Organic Extra Virgin Olive Oil',
   'Olio Anfosso': 'Anfosso Olive Oil',
   'Crema di Pistacchio': 'Pistachio Pesto',
   'Crema Dolce al Pistacchio': 'Sweet Pistachio Spread',
-  'Torrone Assortimento': 'Assorted Torrone',
   'Fiasconaro': 'Fiasconaro',
   'Colomba Classica': 'Colomba'
 };
@@ -2515,7 +2429,6 @@ const DISH_DESCRIPTIONS_EN = {
   'Cappelletti Mostarda': 'Sweet fried cappelletti filled with mostarda, dusted with icing sugar. A traditional Venetian Carnival sweet.',
   'Porchetta di Nostra Produzione': 'House-made roast porchetta, scented with rosemary, garlic and wild fennel, slow-cooked until soft and flavorful.',
   'Scaloppine di Pollo al Marsala': 'Chicken breast slices pan-cooked and deglazed with Marsala, for a delicate, velvety sauce.',
-  'Cioccolato Laica': 'Laica chocolate, a love of chocolate since 1946. Tradition, quality and craft from Arona.',
   'Pane di Semola Forte': 'Durum wheat semola bread with sourdough starter, Forte di Altamura brand. Crisp crust and soft, fragrant crumb.',
   'Taralli Danieli': 'Handmade Apulian taralli by Danieli, the bakery of Puglia from Bitonto. In Cacio e Pepe, Pizza and sweet Delizie variants.',
   'Lasagne Carne': 'Fresh pasta, ragù, béchamel, Grana',
@@ -2524,11 +2437,9 @@ const DISH_DESCRIPTIONS_EN = {
   'Involtini Valdostani': 'Eggplant, cooked ham, cheese.',
   "Sciroppo per l'inverno": 'Italian honey, propolis, eucalyptus and mountain pine oil — the natural Alpine remedy.',
   'Tonno di Carloforte': 'Skipjack tuna in olive oil, caught and canned in Carloforte. Tonnare P.I.A.M.',
-  'Babbi Dolcetorta al pistacchio': 'Pistachio wafer cake coated in milk chocolate — a specialty from Romagna tradition.',
   'Babbi Viennesi Classico': 'Wafer filled with hazelnut cream, coated in dark chocolate — a Babbi classic since 1952.',
   'Pan Brioche Antonio Mattei': 'Toasted brioche slices from Antonio Mattei, a Prato bakery since 1858 — available classic, whole-grain or sugar-free.',
   'Taglio di Salmone': 'Fresh salmon fillet, cut to order at the counter — great pan-seared, oven-baked or marinated.',
-  'Cioccolato Origine': 'Chocolate bars with no added sugar — milk, dark, with hazelnuts or pistachios.',
   'Prosciutto di Parma 24 Mesi': 'Prosciutto di Parma DOP aged 24 months — Battilani di Riazzi. Sweet, fragrant, knife-cut.',
   'Prosciutto di San Daniele Magnum': 'Prosciutto di San Daniele DOP Linea Extra Magnum — Carni Padane. Long-aged, sweet and delicate, knife-cut.',
   'Frutta in Acquavite Prunotto': 'Mariangela Prunotto fruit preserved in spirits, in two flavors: cherries in Moscato grappa spirits, and grapes in Moscato grappa spirits. Enjoy at the end of a meal or with cheeses and desserts.',
@@ -2544,7 +2455,6 @@ const DISH_DESCRIPTIONS_EN = {
   'Albicocche in Grappa Brezzo': "Whole fruit preserved in syrup with grappa — Brezzo's 'Le Grappolose' line.",
   'Ciliegia in Liquore Brezzo': "Whole cherries preserved in liqueur — Brezzo's 'Le Grappolose' line.",
   'Distillati Of Bonollo 1908': 'The Of line by Bonollo 1908: Of Dorange with orange, Grappa Of Amarone Barrique and Amaro Of. After-dinner spirits in collectible bottles. Also available as a gift box.',
-  'Coccole Of Bonollo': 'Coccole Of chocolates by Bonollo, filled with Grappa Of Amarone Barrique.',
   'Chocotaste Of Bonollo': 'Chocotaste gift box by Bonollo: a bottle of Grappa Of Amarone Barrique and a dark chocolate cigar, in an elegant collectible tin.',
   'Bonollo Cuore 1908': 'Bonollo 1908 grappa in a glass decanter with a decorative heart, in an elegant gift box.',
   'Cremini Baratti & Milano': 'Gift box of assorted cremini by Baratti & Milano, the historic Turin chocolatier since 1858.',
@@ -2621,30 +2531,20 @@ const DISH_DESCRIPTIONS_EN = {
   'Torta Formaggi': 'Layered cheese torte, garnished with walnuts and candied cherries — perfect as a starter or for a buffet.',
   'Ricottine di Bufala': 'Buffalo milk ricotta, fresh and creamy — in single-serving cups.',
   "Foglie d'Ulivo agli Spinaci": 'Durum wheat semolina pasta with spinach, shaped like olive leaves, by Specialità Salvagno. Ideal with light extra-virgin olive oil dressings.',
-  'Torronfetta Barbero': 'Crumbly D. Barbero nougat in thin slices, available with almonds or pistachios. Crisp and delicate, perfect with coffee.',
-  'Marmellata di Limoni di Sicilia': 'Sicilian lemon marmalade by Fiasconaro, with an intense citrus aroma. Excellent on toast or for filling cakes.',
   'Confettura di Mirtilli Brezzo': 'Brezzo "La Sciroppata" blueberry jam, handmade with fresh fruit. Ideal on tarts, cheeses and wholesome breakfasts.',
   'Confettura Chiaverini': 'Extra jams by Chiaverini of Florence, since 1928, in Wild Blackberry, Fig with Almond, Chestnut and Renette Apple flavors.',
   "Miele all'Arancio Brezzo": 'Italian Brezzo honey flavored with orange, in a jar with a wooden dipper. Delicate and fragrant, perfect for tea and infusions.',
-  'Atlante dei Mieli Brezzo': 'Tasting box with 18 single-origin Italian honeys in sample jars — Brezzo. A journey through Italy\'s finest honey varieties. Sold together in one package, as shown in the photo.',
   'Miele del Favo Acacia Brezzo': 'Brezzo acacia honey still in the honeycomb, in its original wax. Enjoy sliced or spread on bread.',
   'Miele di Acacia Biologico Brezzo': 'Organic Italian acacia honey by Brezzo, pale and delicate, does not crystallize. From certified organic farming.',
   'Crema Fondente Brezzo': 'Dark chocolate spreadable cream by Brezzo, made exclusively from Piedmont I.G.P. hazelnuts. Excellent on bread or by the spoonful.',
   'Miele di Castagno, Acacia e Corbezzolo Brezzo': 'Italian honeys by Brezzo: Chestnut, with an intense, slightly bitter flavor; Acacia, pale and delicate, does not crystallize; Strawberry Tree, intense and slightly bitter, typical of Mediterranean scrubland. All pair well with aged cheeses. Available individually, not sold as a single package.',
   'Assortimento Tisane Biologiche Brezzo': 'Display stand with the complete assortment of Brezzo organic herbal teas: Chamomile, Licorice-Fennel, Drainage, Green Tea, Blueberry, Digestive, Seraserena, Bioregola, Detox, Linden-Orange, Mallow, Lemon-Ginger, Mint-Verbena, Rooibos-Mandarin-Ginger, Pomegranate, Orange-Cinnamon-Ginger, Fennel, Mountain Pine-Eucalyptus, Dog Rose-Hibiscus, Ginger-Turmeric. Each flavor is available individually, not sold as a single package.',
-  'Amaretti Morbidi Brezzo': 'Soft Brezzo amaretti in Mixed Fruit, Lemon, and Peach & Chocolate flavors, gluten-free. Available individually, not sold as a single package.',
-  'Le Creme Spalmabili Brezzo': 'Brezzo gift set of spreadable creams: Almond Cream, Pistachio Cream, Gianduia Cream, Dark Chocolate & Hazelnut Cream, and Honey & Hazelnut Cream. Sold together in one package, as shown in the photo.',
-  'Composta di Frutta Bio Brezzo': 'Brezzo gift set of organic fruit compotes, sweetened only with fruit sugars: Apricot, Cherry, Blueberry, Strawberry, Blackberry, and Bitter Orange. Sold together in one package, as shown in the photo.',
-  'Tris di Sughi Brezzo': 'Brezzo gift set with three ready-made sauces: Cacio e Pepe, Carbonara Sauce, Amatriciana Sauce. Sold together in one package, as shown in the photo.',
   'Tris di Specialità al Tartufo Brezzo': 'Brezzo gift set with three truffle specialties: Truffle Salt, Truffle Sauce, White Truffle Cream. Sold together in one package, as shown in the photo.',
-  'Salsa Dolce Brezzo': 'Brezzo sweet sauces in Pear & Ginger and Pepper & Mustard flavors, ideal with cheeses and boiled meats. Sold together in one package, as shown in the photo.',
   'Confetture Albicocca e Pesca Lazzaris': 'Lazzaris apricot and peach jams, sweetened only with grape sugar. Selected fruit with a natural, genuine taste. Available individually, not sold as a single package.',
-  'Gianduiotto Fondente Barbero': 'Dark gianduiotti by D. Barbero of Asti, in a collectible vintage tin. Fine chocolate with Piedmont hazelnuts.',
   'Olio Extra Vergine di Oliva Biologico Salvagno': 'Organic extra virgin olive oil by Frantoio Salvagno, cold-pressed. Fruity and balanced, ideal used raw.',
   'Olio Anfosso': 'Anfosso extra virgin olive oil, in the brand\'s iconic hand-painted animal-themed bottles. Available in several designs.',
   'Crema di Pistacchio': 'Pistachio pesto by Peccatucci di Mamma Andrea, from Palermo: sweet-savory flavor, perfect on bruschetta, pasta or cheese.',
   'Crema Dolce al Pistacchio': 'Sweet pistachio spread by Peccatucci di Mamma Andrea, from Palermo: enjoy on bread, desserts or by the spoonful.',
-  'Torrone Assortimento': 'An assortment of artisanal torroncini in six flavors — almond, pistachio, dark chocolate and candied fruit — a delicious holiday gift.',
   'Fiasconaro': 'Panettone and specialty products from the Sicilian pastry house Fiasconaro. Discover the full collection.',
   'Colomba Classica': 'Artisanal Fiasconaro colomba with candied orange and almond glaze. Available in a variety of flavors depending on what\'s in stock — ask us about the current selection.'
 };
@@ -2688,7 +2588,7 @@ const MENU_SECTIONS = [{
   titleVec: 'Roba Bòna',
   subtitle: 'Selezioni di stagione e promozioni',
   subtitleEn: 'Seasonal selections and specials',
-  dishes: ['Selezione di Formaggi', 'Ricottine di Bufala', 'Prodotti Tipici Rovigo', "Foglie d'Ulivo agli Spinaci", 'Olio Extra Vergine di Oliva Biologico Salvagno', 'Olio Anfosso', 'Torronfetta Barbero', 'Gianduiotto Fondente Barbero', 'Confettura di Mirtilli Brezzo', 'Confettura Chiaverini', "Miele all'Arancio Brezzo", 'Atlante dei Mieli Brezzo', 'Miele del Favo Acacia Brezzo', 'Miele di Acacia Biologico Brezzo', 'Crema Fondente Brezzo', 'Miele di Castagno, Acacia e Corbezzolo Brezzo', 'Assortimento Tisane Biologiche Brezzo', 'Amaretti Morbidi Brezzo', 'Le Creme Spalmabili Brezzo', 'Composta di Frutta Bio Brezzo', 'Tris di Sughi Brezzo', 'Tris di Specialità al Tartufo Brezzo', 'Salsa Dolce Brezzo', 'Albicocche in Grappa Brezzo', 'Ciliegia in Liquore Brezzo', 'Distillati Of Bonollo 1908', 'Coccole Of Bonollo', 'Chocotaste Of Bonollo', 'Bonollo Cuore 1908', 'Cremini Baratti & Milano', 'Porcini Tagliati Testa Nera', 'Marmellata di Limoni di Sicilia', 'Confetture Albicocca e Pesca Lazzaris', 'Cioccolato Laica', 'Pane di Semola Forte', 'Pan Brioche Antonio Mattei', 'Taralli Danieli', 'Confettura Extra Mistilli', 'Crema Zabaione con Marsala', 'Aceto Balsamico IGP Campari', 'Aceto Balsamico Oro Gold', "Sciroppo per l'inverno", 'Tonno di Carloforte', 'Taglio di Salmone', 'Babbi Dolcetorta al pistacchio', 'Babbi Viennesi Classico', 'Cioccolato Origine', 'Prosciutto di Parma 24 Mesi', 'Prosciutto di San Daniele Magnum', 'Frutta in Acquavite Prunotto', 'Riso Acquerello 8 Anni', 'Fusilli di Pisa Martelli', 'Ragù di Cervo Regi', 'Grissini Il Panificio', 'Prosecco Astoria & Fongaro', 'Ciambelline Bergamini', 'Vini Assortiti', 'Vino Novello', 'Babà al Rhum', 'Babà al Limoncello', 'Specialità di Grano', 'Selezione Champagne e Spumanti', 'Bellavista Alma Grande Cuvée Brut', 'Crema di Pistacchio', 'Crema Dolce al Pistacchio', 'Torrone Assortimento', 'Fiasconaro', 'Colomba Classica']
+  dishes: ['Selezione di Formaggi', 'Ricottine di Bufala', 'Prodotti Tipici Rovigo', "Foglie d'Ulivo agli Spinaci", 'Olio Extra Vergine di Oliva Biologico Salvagno', 'Olio Anfosso', 'Confettura di Mirtilli Brezzo', 'Confettura Chiaverini', "Miele all'Arancio Brezzo", 'Miele del Favo Acacia Brezzo', 'Miele di Acacia Biologico Brezzo', 'Crema Fondente Brezzo', 'Miele di Castagno, Acacia e Corbezzolo Brezzo', 'Assortimento Tisane Biologiche Brezzo', 'Tris di Specialità al Tartufo Brezzo', 'Albicocche in Grappa Brezzo', 'Ciliegia in Liquore Brezzo', 'Distillati Of Bonollo 1908', 'Chocotaste Of Bonollo', 'Bonollo Cuore 1908', 'Cremini Baratti & Milano', 'Porcini Tagliati Testa Nera', 'Confetture Albicocca e Pesca Lazzaris', 'Pane di Semola Forte', 'Pan Brioche Antonio Mattei', 'Taralli Danieli', 'Confettura Extra Mistilli', 'Crema Zabaione con Marsala', 'Aceto Balsamico IGP Campari', 'Aceto Balsamico Oro Gold', "Sciroppo per l'inverno", 'Tonno di Carloforte', 'Taglio di Salmone', 'Babbi Viennesi Classico', 'Prosciutto di Parma 24 Mesi', 'Prosciutto di San Daniele Magnum', 'Frutta in Acquavite Prunotto', 'Riso Acquerello 8 Anni', 'Fusilli di Pisa Martelli', 'Ragù di Cervo Regi', 'Grissini Il Panificio', 'Prosecco Astoria & Fongaro', 'Ciambelline Bergamini', 'Vini Assortiti', 'Vino Novello', 'Babà al Rhum', 'Babà al Limoncello', 'Specialità di Grano', 'Selezione Champagne e Spumanti', 'Bellavista Alma Grande Cuvée Brut', 'Crema di Pistacchio', 'Crema Dolce al Pistacchio', 'Fiasconaro', 'Colomba Classica']
 }];
 function MenuSection() {
   const [selected, setSelected] = useState(null);
