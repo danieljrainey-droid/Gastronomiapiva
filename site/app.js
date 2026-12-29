@@ -1806,13 +1806,17 @@ function pickRotating(list, count, seed) {
   }
   return arr.slice(0, count);
 }
+const FESTE_END_OVERRIDE = [2026, 12, 29];
 function getSeasonForDate(date) {
   const year = date.getFullYear();
   const month = date.getMonth() + 1;
   const day = date.getDate();
   const d0 = new Date(year, date.getMonth(), day);
-  if (month === 12) return 'feste';
-  if (month === 1 && day <= 6) return 'feste';
+  const festeEnded = FESTE_END_OVERRIDE && d0 >= new Date(FESTE_END_OVERRIDE[0], FESTE_END_OVERRIDE[1] - 1, FESTE_END_OVERRIDE[2]);
+  if (!festeEnded) {
+    if (month === 12) return 'feste';
+    if (month === 1 && day <= 6) return 'feste';
+  }
   const fatTuesday = getFatTuesday(year);
   const jan6 = new Date(year, 0, 6);
   if (d0 >= jan6 && d0 <= fatTuesday) return 'carnevale';

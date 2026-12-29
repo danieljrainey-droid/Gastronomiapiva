@@ -921,15 +921,26 @@ function pickRotating(list, count, seed) {
   return arr.slice(0, count);
 }
 
+/* Fine anticipata della promozione "feste" per quest'anno, su richiesta esplicita
+   dei proprietari (vale solo fino al 6 gennaio: dopo quella data il calendario
+   normale prende comunque il sopravvento). Formato: [anno, mese(1-12), giorno],
+   oppure null per usare sempre il calendario normale (1 dicembre – 6 gennaio).
+   Ripristinare a null il prossimo anno. */
+const FESTE_END_OVERRIDE = [2026, 12, 29];
 function getSeasonForDate(date) {
   const year = date.getFullYear();
   const month = date.getMonth() + 1; // 1–12
   const day = date.getDate();
   const d0 = new Date(year, date.getMonth(), day);
 
+  const festeEnded = FESTE_END_OVERRIDE
+    && d0 >= new Date(FESTE_END_OVERRIDE[0], FESTE_END_OVERRIDE[1] - 1, FESTE_END_OVERRIDE[2]);
+
   // Feste: 1 dicembre – 6 gennaio (a cavallo dell'anno).
-  if (month === 12) return 'feste';
-  if (month === 1 && day <= 6) return 'feste';
+  if (!festeEnded) {
+    if (month === 12) return 'feste';
+    if (month === 1 && day <= 6) return 'feste';
+  }
 
   const fatTuesday = getFatTuesday(year);
   const jan6 = new Date(year, 0, 6);
